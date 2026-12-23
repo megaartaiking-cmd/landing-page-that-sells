@@ -38,6 +38,18 @@ Create a high-converting landing page from one product or service: offer, headli
 3. Ask in plain language using the example prompts above.
 4. Get a ready-to-use result, then iterate with follow-up prompts.
 
+## ✅ Before You Start
+
+The copy is only as specific as the details you give. Prepare these five things first:
+
+- **Product or service** — what exactly is being sold, in one sentence
+- **Audience** — who it is for, and the problem it solves for them
+- **Price** — the price, or the range you are considering
+- **Proof** — results, numbers, testimonials, or experience you can honestly claim
+- **Call to action** — where the main button should send people (checkout, DM, form, booking page)
+
+Filled-in example: "Make a landing page for my 4-week video-editing course for beginners. Price is $$29. Students learn CapCut and post their first Short in week one. The button should link to my checkout page."
+
 ## 👥 Who It's For
 
 Creators, freelancers, developers, marketers and business owners who want professional results from AI without writing complex prompts from scratch.
